@@ -87,17 +87,6 @@ A small **Shell + Makefile** setup that streams an Android phone camera to macOS
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=bysandries&show_icons=true&hide_border=true&title_color=1496CD&icon_color=1496CD&text_color=1B2A4A" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bysandries&layout=compact&hide_border=true&title_color=1496CD&text_color=1B2A4A" />
-
-</div>
-
----
-
 ## 🤝 Connect
 
 <p>
