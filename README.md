@@ -25,7 +25,8 @@ I'm a student at **Edmonds College** finishing two AAS-T degrees — **Computer 
 
 ## 🚀 Featured Projects
 
-### 🏠 [Seattle Affordable Housing Scraper](https://github.com/bysandries/Seattle-Affordable-Housing-Scraper)
+### 🏠 [Washington Affordable Housing Search
+](washington-affordable-housing-search.vercel.app)
 Full-stack app that scrapes ~742 affordable-housing listings from the City of Seattle's ArcGIS server and maps live unit availability & pricing.
 
 `Python` · `Playwright` · `SQLite` · `Next.js` · `Leaflet`
