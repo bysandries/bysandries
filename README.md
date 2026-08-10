@@ -26,7 +26,7 @@ I'm a student at **Edmonds College** finishing two AAS-T degrees — **Computer 
 ## 🚀 Featured Projects
 
 ### 🏠 [Washington Affordable Housing Search](https://washington-affordable-housing-search.vercel.app)
-A full-stack, special-purpose search engine that makes Washington's scattered affordable-housing landscape actually searchable. It crawls and indexes public data the way a web search engine does respecting robots.txt, rate-limiting itself, touching only public pages and presents everything on an interactive map with live pricing.
+A full-stack, special-purpose search engine that makes Washington's scattered affordable-housing landscape actually searchable. It crawls and indexes public data the way a web search engine does respecting robots.txt, rate-limiting itself, touching only public pages and presents everything on an interactive map with live pricing. [GitHub Code Repository](https://github.com/bysandries/Washington-Affordable-Housing-Search-Engine)
 
 `Python` · `Playwright` · `SQLite` · `Next.js` · `Leaflet` · `Vercel`
 
