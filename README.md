@@ -26,9 +26,9 @@ I'm a student at **Edmonds College** finishing two AAS-T degrees — **Computer 
 ## 🚀 Featured Projects
 
 ### 🏠 [Washington Affordable Housing Search](https://washington-affordable-housing-search.vercel.app)
-Full-stack app that scrapes ~742 affordable-housing listings from the City of Seattle's ArcGIS server and maps live unit availability & pricing.
+A full-stack, special-purpose search engine that makes Washington's scattered affordable-housing landscape actually searchable. It crawls and indexes public data the way a web search engine does respecting robots.txt, rate-limiting itself, touching only public pages and presents everything on an interactive map with live pricing.
 
-`Python` · `Playwright` · `SQLite` · `Next.js` · `Leaflet`
+`Python` · `Playwright` · `SQLite` · `Next.js` · `Leaflet` · `Vercel`
 
 ### 📓 [Universal CS143 Notebook](https://github.com/bysandries/v0-universal-cs143-notebook) · [Live demo →](https://v0-universal-cs143-notebook.vercel.app)
 Browser-based Java IDE that compiles & runs Java entirely client-side (CheerpJ + WASM) and turns lab PDFs into interactive, Jupyter-style notebooks.
